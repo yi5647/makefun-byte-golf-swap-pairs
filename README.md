@@ -6,7 +6,7 @@
 
 Swaps every adjacent character pair on each input line,
 odd last character stays, line structure preserved.
-`main.py` reads the test file under `/input` and writes
+`main.ts` reads the test file under `/input` and writes
 `/output/output.txt`.
 
 Bounty: https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2
